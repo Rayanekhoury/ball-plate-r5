@@ -1,0 +1,186 @@
+{
+  "tag": "v2_check",
+  "model": "best_model_v2/best_model",
+  "episodes": [
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.3596462905406952,
+      "final_dist_from_center_cm": 0.12236922234296799,
+      "max_dist_from_center_cm": 4.330150604248047,
+      "seed": 0
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.4851217567920685,
+      "final_dist_from_center_cm": 0.16484491527080536,
+      "max_dist_from_center_cm": 7.217163562774658,
+      "seed": 1
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.3575855791568756,
+      "final_dist_from_center_cm": 0.13716590404510498,
+      "max_dist_from_center_cm": 4.9942193031311035,
+      "seed": 2
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.47894635796546936,
+      "final_dist_from_center_cm": 0.19732515513896942,
+      "max_dist_from_center_cm": 7.841731548309326,
+      "seed": 3
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.4749263823032379,
+      "final_dist_from_center_cm": 0.1397160291671753,
+      "max_dist_from_center_cm": 7.154390335083008,
+      "seed": 4
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.4152408540248871,
+      "final_dist_from_center_cm": 0.1724759191274643,
+      "max_dist_from_center_cm": 6.9486470222473145,
+      "seed": 5
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.264140248298645,
+      "final_dist_from_center_cm": 0.14105761051177979,
+      "max_dist_from_center_cm": 2.5924534797668457,
+      "seed": 6
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.401895672082901,
+      "final_dist_from_center_cm": 0.11532821506261826,
+      "max_dist_from_center_cm": 6.6653571128845215,
+      "seed": 7
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.5217769742012024,
+      "final_dist_from_center_cm": 0.09245376288890839,
+      "max_dist_from_center_cm": 8.295013427734375,
+      "seed": 8
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.4472277760505676,
+      "final_dist_from_center_cm": 0.10546793788671494,
+      "max_dist_from_center_cm": 6.872771739959717,
+      "seed": 9
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.5733110904693604,
+      "final_dist_from_center_cm": 0.1485615074634552,
+      "max_dist_from_center_cm": 8.682541847229004,
+      "seed": 10
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.3700755536556244,
+      "final_dist_from_center_cm": 0.1310526579618454,
+      "max_dist_from_center_cm": 5.963248252868652,
+      "seed": 11
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.4937347173690796,
+      "final_dist_from_center_cm": 0.1349610984325409,
+      "max_dist_from_center_cm": 8.184170722961426,
+      "seed": 12
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.4942726492881775,
+      "final_dist_from_center_cm": 0.13458819687366486,
+      "max_dist_from_center_cm": 8.159615516662598,
+      "seed": 13
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.38497844338417053,
+      "final_dist_from_center_cm": 0.12284686416387558,
+      "max_dist_from_center_cm": 5.7478413581848145,
+      "seed": 14
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.3579578697681427,
+      "final_dist_from_center_cm": 0.13532410562038422,
+      "max_dist_from_center_cm": 5.9253106117248535,
+      "seed": 15
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.20375771820545197,
+      "final_dist_from_center_cm": 0.12937504053115845,
+      "max_dist_from_center_cm": 1.5527876615524292,
+      "seed": 16
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.5031136870384216,
+      "final_dist_from_center_cm": 0.16177332401275635,
+      "max_dist_from_center_cm": 7.739625930786133,
+      "seed": 17
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.26792964339256287,
+      "final_dist_from_center_cm": 0.16125427186489105,
+      "max_dist_from_center_cm": 3.830897331237793,
+      "seed": 18
+    },
+    {
+      "episode_length_steps": 500,
+      "episode_length_s": 9.979999999999876,
+      "fell_off": false,
+      "mean_dist_from_center_cm": 0.42240285873413086,
+      "final_dist_from_center_cm": 0.11934919655323029,
+      "max_dist_from_center_cm": 6.945987701416016,
+      "seed": 19
+    }
+  ]
+}
